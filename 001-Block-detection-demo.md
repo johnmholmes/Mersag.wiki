@@ -8,7 +8,7 @@ The plank uses an Arduino Mega and Geek Robot motor shield running DCC-EX for a 
 
 The Code is explained in a YouTube video which can be found via this link :-
 
-### We have the following types of sensors :- 
+### Sensors Types:- 
 
 1. A MERG (model electronic railway group) pocket money kit 7.
 2. A drop diode detector circuit created by Steve.
