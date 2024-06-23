@@ -1,4 +1,4 @@
-# Welcome to the Merseyside Area Group Arduino wiki!
+# Welcome to the Merseyside Area Group Wiki
 
 This Wiki home page will be used to share any Arduino based sketches. Each sketch will have its own page with details we feel will assist members wanting to use the sketches. 
 
