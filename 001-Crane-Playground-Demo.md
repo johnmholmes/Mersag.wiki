@@ -6,6 +6,8 @@ This demonstration has been seen in the YouTube videos.
 
 2. Part 2 the sketch https://youtu.be/jIBAtj9wQZM
 
+3. Part 3 the 3D printing info https://youtu.be/LQxM9zq0dxI
+
 ## The Sketch
 
 The sketch can be found in the CranePlayground folder.
