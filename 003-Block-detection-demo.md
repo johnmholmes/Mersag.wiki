@@ -1,4 +1,6 @@
-## The Arduino block / Spot detection demo plank.
+## Introduction
+
+The Arduino block / Spot detection demo plank.
 
 This demo plank has 5 different sensor types, and is used to demonstrate block detection and spot detection on a model railway. Coding is the work of Steve Lomax and can be found in the Block Detection folder of this repository.
 
