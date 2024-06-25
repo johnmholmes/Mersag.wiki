@@ -20,5 +20,11 @@ To be added after 26th June 2024.
 4. A infrared detector.
 5. A reed switch.
 
+## PMK7 Kit.
+
+Details of this kit can be found in this short presentation video which was shown at the 26th zoom meeting. https://youtu.be/dyPc-JG-Rmg
+
+
+
 
 
