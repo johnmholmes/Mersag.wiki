@@ -6,7 +6,7 @@ This demo plank has 5 different sensor types, and is used to demonstrate block d
 
 ![IMG_20240623_115122829](https://github.com/johnmholmes/MerseysideAG_Arduino/assets/60571002/46f5b011-43bd-44eb-8f4c-775fb3df8ece)
 
-The plank uses an Arduino Mega and Geek Robot motor shield running DCC-EX for a command station. We also have an Arduino Nano which is running Steve sketch.
+The plank uses an Arduino Mega and Geek Robot motor shield running DCC-EX for a command station. We also have an Arduino Nano which is running Steve's sketch.
 
 The Code is explained in a YouTube video which can be found via this link :-
 
