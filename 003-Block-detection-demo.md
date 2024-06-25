@@ -22,7 +22,7 @@ To be added after 26th June 2024.
 
 ### PMK7 Kit.
 
-Details of this kit can be found in this short presentation video which was shown at the 26th zoom meeting. https://youtu.be/dyPc-JG-Rmg 
+Details of this kit can be found in this short presentation video which was shown at the 26th June 2024 zoom meeting. https://youtu.be/dyPc-JG-Rmg 
 
 1. This is only available as a paid up member of MERG.
 2. It takes it's power from the track and offers two forms of indicating triggering.
