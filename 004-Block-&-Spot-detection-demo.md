@@ -27,6 +27,11 @@ Details of this kit can be found in this short presentation video which was show
 1. This is only available as a paid up member of MERG.
 2. It takes it's power from the track and offers two forms of indicating triggering.
 
+Pros & Cons
+
+![pmk7 pros   cons](https://github.com/johnmholmes/Mersag/assets/60571002/3b87afdf-5306-4a98-88be-d7bdca6f236f)
+
+
 
 
 
