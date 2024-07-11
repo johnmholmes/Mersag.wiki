@@ -6,4 +6,4 @@ It will be used to share any Arduino based sketches we demonstrate. Each sketch 
 
 I will also add the Jython scripts to assist with using JMRI to run automation as seen in the demo plank so far.
 
-The Merseyside AG is part of the MERG (model electronic railway group), however this site is not endorsed by the group in any way and is individual members opinions, and are shared in good faith with no warranty or guarantees. Use them for education purposes only.
+The Merseyside AG is part of the MERG (model electronic railway group), however this Wiki is not endorsed by the group in any way and is individual members opinions, and are shared in good faith with no warranty or guarantees. Use them for education purposes only.
