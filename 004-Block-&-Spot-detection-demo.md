@@ -19,7 +19,7 @@ To be able to add the sensors using JMRI I need to enable the EEPROM during the 
 https://youtu.be/N-erNIl9ydo
 
 
-### Block Sensors Types.
+## Block Sensors Types.
 
 1. A MERG (model electronic railway group) pocket money kit 7.
 2. A drop diode detector circuit created by Steve.
@@ -27,7 +27,7 @@ https://youtu.be/N-erNIl9ydo
 4. A infrared detector.
 5. A reed switch.
 
-### ## PMK7 Kit.
+### PMK7 Kit.
 
 Details of this kit can be found in this short presentation video which was shown at the 26th June 2024 zoom meeting. https://youtu.be/dyPc-JG-Rmg 
 
@@ -40,7 +40,7 @@ Pros & Cons
 
 ![pmk7](https://github.com/user-attachments/assets/deaa892e-0ded-4a16-8954-7646120ea3dc)
 
-### ## Diode Drop
+### Diode Drop
 
 This is a Vero board device Steve has made from a number of components
 
@@ -62,4 +62,4 @@ Pros & Cons
 
 ![ct3](https://github.com/user-attachments/assets/3f2ea4b3-0984-4d46-9256-7454f0a66671)
 
-### Spot Detection Sensor Types
+## Spot Detection Sensor Types
