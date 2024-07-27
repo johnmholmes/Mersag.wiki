@@ -80,4 +80,5 @@ We are using two types of sensors for the demonstration plank.
 
 ## Why Use Arduino
 
-![why arduino](https://github.com/user-attachments/assets/dd221fb1-86d4-40c3-9f35-ee0b3cc3be6b)
+![why arduino](https://github.com/user-attachments/assets/377279df-0bf8-4e26-94d6-8b5e9a1bc188)
+
