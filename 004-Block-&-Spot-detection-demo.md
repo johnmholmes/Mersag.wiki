@@ -94,3 +94,7 @@ https://youtu.be/3_JpFIeWxik
 ### Better approach
 
 https://youtu.be/rIj8A1HA_ug
+
+## JMRI Control
+
+We used JMRI to add the sensor logic Arduino Nano to the DCC-EX command station. This can be seen in the following short video.
