@@ -12,6 +12,13 @@ Steve currently has two versions of code which is explained in two YouTube video
 
 To be added after 26th June 2024.
 
+### DCC-EX Install EEPROM Update
+
+To be able to add the sensors using JMRI I need to enable the EEPROM during the DCC-EX software install. I also wanted to add a few extra features to assist us moving forward.
+
+https://youtu.be/N-erNIl9ydo
+
+
 ### Sensors Types.
 
 1. A MERG (model electronic railway group) pocket money kit 7.
