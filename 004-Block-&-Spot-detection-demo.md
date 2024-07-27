@@ -38,6 +38,8 @@ Pros & Cons
 
 ![pmk7 pros   cons](https://github.com/johnmholmes/Mersag/assets/60571002/3b87afdf-5306-4a98-88be-d7bdca6f236f)
 
+![pmk7](https://github.com/user-attachments/assets/deaa892e-0ded-4a16-8954-7646120ea3dc)
+
 ### Diode Drop
 
 This is a Vero board device Steve has made from a number of components
