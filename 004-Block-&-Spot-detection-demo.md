@@ -77,3 +77,7 @@ We are using two types of sensors for the demonstration plank.
 ### Magnetic Reed Switch
 
 ![magnet reed](https://github.com/user-attachments/assets/98cf9957-02a3-411d-a3ff-469aa7a9ea36)
+
+## Why Use Arduino
+
+![why arduino](https://github.com/user-attachments/assets/dd221fb1-86d4-40c3-9f35-ee0b3cc3be6b)
