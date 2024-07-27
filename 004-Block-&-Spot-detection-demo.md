@@ -14,7 +14,7 @@ To be added after 26th June 2024.
 
 ### DCC-EX Install EEPROM Update
 
-To be able to add the sensors using JMRI I need to enable the EEPROM during the DCC-EX software install. I also wanted to add a few extra features to assist us moving forward.
+To be able to add the sensors using JMRI I need to enable the EEPROM during the DCC-EX software install. I also wanted to add a few extra features to assist us moving forward. This short 2 minute video shows the steps required when using the automatic installer.
 
 https://youtu.be/N-erNIl9ydo
 
