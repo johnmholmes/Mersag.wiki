@@ -50,7 +50,7 @@ Pros & Cons
 
 ![dd 2](https://github.com/johnmholmes/Mersag/assets/60571002/f4516488-4efe-4989-9b82-1b455d6d304d)
 
-### ## Current Transformer Module
+### Current Transformer Module
 
 This is a commercial available unit which is designed for higher amperages than used on model railway layouts.
 
@@ -63,3 +63,17 @@ Pros & Cons
 ![ct3](https://github.com/user-attachments/assets/3f2ea4b3-0984-4d46-9256-7454f0a66671)
 
 ## Spot Detection Sensor Types
+
+We are using two types of sensors for the demonstration plank.
+
+![spot 1](https://github.com/user-attachments/assets/b750567a-870b-40c2-9b17-51f92cec313c)
+
+![spot 2](https://github.com/user-attachments/assets/1244149d-b617-4a16-8fa9-16d3842a6c47)
+
+### Reflective Infrared 
+
+![ir 1](https://github.com/user-attachments/assets/559642f5-41bd-4648-8bab-eb129f2b5153)
+
+### Magnetic Reed Switch
+
+![magnet reed](https://github.com/user-attachments/assets/98cf9957-02a3-411d-a3ff-469aa7a9ea36)
