@@ -50,5 +50,16 @@ Pros & Cons
 
 ![dd 2](https://github.com/johnmholmes/Mersag/assets/60571002/f4516488-4efe-4989-9b82-1b455d6d304d)
 
+### Current Transformer Module
+
+This is a commercial available unit which is designed for higher amperages than used on model railway layouts.
+
+Pros & Cons
+
+![CT Module](https://github.com/user-attachments/assets/1c0ef66e-84d0-4992-95b9-de8834895f87)
+
+![CT 2](https://github.com/user-attachments/assets/4998e1c7-f3c9-4cec-bbbe-4e7a6c160354)
+
+![ct3](https://github.com/user-attachments/assets/3f2ea4b3-0984-4d46-9256-7454f0a66671)
 
 
