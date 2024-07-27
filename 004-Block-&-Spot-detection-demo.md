@@ -83,3 +83,14 @@ We are using two types of sensors for the demonstration plank.
 
 ![why arduino](https://github.com/user-attachments/assets/377279df-0bf8-4e26-94d6-8b5e9a1bc188)
 
+## Arduino Sketches
+
+There are two version for this demo, Steve has created two videos that go into the details behind them.
+
+### Easier to understand.
+
+https://youtu.be/3_JpFIeWxik
+
+### Better approach
+
+https://youtu.be/rIj8A1HA_ug
