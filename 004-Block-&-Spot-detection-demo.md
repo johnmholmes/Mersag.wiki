@@ -4,7 +4,7 @@ The Arduino block / Spot detection demo plank.
 
 This demo plank has 5 different sensor types, and is used to demonstrate block detection and spot detection on a model railway. Coding is the work of Steve Lomax and can be found in the Block Detection folder of this repository.
 
-![IMG_20240623_115122829](https://github.com/johnmholmes/MerseysideAG_Arduino/assets/60571002/46f5b011-43bd-44eb-8f4c-775fb3df8ece)
+![IMG_3829](https://github.com/user-attachments/assets/a5035153-1418-43ef-8cf0-f9413653c180)
 
 The plank uses an Arduino Mega and Geek Robot motor shield running DCC-EX for a command station. We also have an Arduino Nano which is running Steve's sketch.
 
