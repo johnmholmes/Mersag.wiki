@@ -4,6 +4,8 @@ The reason I am sharing this project with the group is because I feel it offers 
 
 The project will be shared with short step by step videos shared on the MersAG YouTube video channel as I make the available. I am using GitHub rather than the MERG Knowledgebase as I find it easier this way.
 
+I will not be going in to how it all works as this will put a lot of people off trying to give this a go. But will cover the important items I feel need to be explained.
+
 ### Items required for the project.
 
 1. At the start of the project the CANUSB4 kit is available at £12.54 plus postage.
@@ -14,7 +16,9 @@ The project will be shared with short step by step videos shared on the MersAG Y
 6. Suitable current limiting resisters x 6.
 7. Push buttons x 6.
 8. Breadboard.
-9. 12volt 2 Amp power supply.
+9. 12volt 2 Amp power supply. Used later on in the series.
+10. A computer with the Arduino IDE installed.
+11. Installed libraries covered in the videos.
 
 ### Connecting the Arduino to the MCP2515 Module
 
