@@ -18,3 +18,7 @@ The project will be shared with short step by step videos shared on the MersAG Y
 
 ### Connecting the Arduino to the MCP2515 Module
 
+![download](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/e68fd196-8ec6-48b8-b4f4-9b9842502c0f)
+
+![Screenshot 2023-12-10 041615](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/bab34987-935f-4620-99e1-cbbbd87b9cb0)
+
