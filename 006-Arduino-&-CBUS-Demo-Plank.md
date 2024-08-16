@@ -30,5 +30,5 @@ https://youtu.be/qulLcbNJFVg
 
 ### Part 2 Can Bus wiring & Termination resistors
 
-
+My intention is to keep it simple to follow and not go into much details. Depending on the layout side certain things will need to be taken into consideration.
 
