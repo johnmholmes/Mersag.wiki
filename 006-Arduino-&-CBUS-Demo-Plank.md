@@ -24,3 +24,7 @@ I will not be going in to how it all works as this will put a lot of people off 
 
 ![Screenshot 2023-12-10 041615](https://github.com/johnmholmes/Arduino-CBUS--Introduction-Series/assets/60571002/bab34987-935f-4620-99e1-cbbbd87b9cb0)
 
+###Part 1 video Intro to project
+
+https://youtu.be/qulLcbNJFVg
+
