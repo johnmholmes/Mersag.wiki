@@ -2,7 +2,7 @@
 
 The reason I am sharing this project with the group is because I feel it offers a good way to have a CAN layout control bus. I will be building this system using Arduino Nano's and the MCP2515 modules which are readily available from various sources. There will be a number of libraries required to get this working.
 
-The project will be shared with short step by step videos shared on the MersAG YouTube video channel as I make the available. I am using GitHub rather than the MERG Knowledgebase as I find it easier this way.
+The project will be shared with short step by step videos shared on the MersAG YouTube video channel as I make them available. I am using GitHub rather than the MERG Knowledgebase as I find it easier this way.
 
 I will not be going in to how it all works as this will put a lot of people off trying to give this a go. But will cover the important items I feel need to be explained.
 
@@ -27,4 +27,8 @@ I will not be going in to how it all works as this will put a lot of people off 
 ### Part 1 video Intro to project
 
 https://youtu.be/qulLcbNJFVg
+
+### Part 2 Can Bus wiring & Termination resistors
+
+
 
