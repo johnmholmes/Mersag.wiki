@@ -32,3 +32,15 @@ https://youtu.be/qulLcbNJFVg
 
 My intention is to keep it simple to follow and not go into much details. Depending on the layout side certain things will need to be taken into consideration.
 
+1. Termination resistors 
+
+It is best practice to use 2 120 ohm resistors at either end of the twisted pair wires of the Can Bus. The MCP2515 modules I show have a jumper that can be used to achieve this.
+
+![Screenshot 2024-08-16 133838](https://github.com/user-attachments/assets/34a2e0c6-c191-4960-9704-00966155b92e)
+
+2. Crystal frequency
+
+There maybe modules that have two different crystals frequencies. I am using the 8 megahertz versions and have set this in the example sketches.
+
+
+
