@@ -1,6 +1,6 @@
 # Welcome to the Merseyside Area Group Wiki
 
-This wiki is made possible with the help of Steve Lomax who has shared is sketches and knowledge at the various meeting so far.
+This wiki is made possible with the help of Steve Lomax who has shared is sketches and knowledge at the various meeting so far. I will be concentrating on the Arduino CBUS side of things.
 
 It will be used to share any Arduino based sketches we demonstrate. Each sketch will have its own page with details we feel will assist members wanting to use the sketches. 
 
