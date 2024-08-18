@@ -34,7 +34,7 @@ I will not be going in to how it all works as this will put a lot of people off 
 
 https://youtu.be/qulLcbNJFVg
 
-### Part 2 Can Bus wiring & Termination resistors
+## Can Bus wiring & Termination resistors
 
 My intention is to keep it simple to follow and not go into much details. Depending on the layout side certain things will need to be taken into consideration.
 
