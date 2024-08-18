@@ -48,5 +48,7 @@ It is best practice to use 2 120 ohm resistors at either end of the twisted pair
 
 The modules have two different crystals frequencies. I am using the 8 megahertz versions and have set this in the example sketches.
 
+### Part 2 video
 
+https://youtu.be/yxI2G12sg5U
 
