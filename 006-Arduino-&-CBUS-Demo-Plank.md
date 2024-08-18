@@ -1,3 +1,9 @@
+## Sketch Differences
+
+While I have used Martins original sketch to produce these versions I have not adopted the changes to the Event variable changes that can be found in his latest version.
+
+I wanted to make a variety of sketches available which people could just download and use without changing anything within the sketch.
+
 ## Project introduction.
 
 The reason I am sharing this project with the group is because I feel it offers a good way to have a CAN layout control bus. I will be building this system using Arduino Nano's and the MCP2515 modules which are readily available from various sources. There will be a number of libraries required to get this working.
