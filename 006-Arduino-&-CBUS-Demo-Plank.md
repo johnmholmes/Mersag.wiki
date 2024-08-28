@@ -1,6 +1,6 @@
 ## Project started mid 2024
 
-## Sketch Differences
+## CAN Input & Outputs Sketches
 
 While I have used Martins original sketch to produce these versions I have not adopted the changes to the Event variable changes that can be found in his latest version.
 
